@@ -1,0 +1,118 @@
+@import url("./animations.css");
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+img {
+	max-width: 100%;
+}
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+.user {
+	background-color: #f5f5f5;
+	padding: 20px;
+	border-radius: 10px;
+	max-width: 300px;
+	transition: all 0.3s ease;
+	img {
+		display: block;
+		margin: 0 auto 20px;
+		width: 200px;
+		/* height: 200px; */
+		object-fit: cover;
+		border-radius: 50%;
+		aspect-ratio: 1/1;
+
+		animation-name: spin;
+		animation-duration: 2s;
+		animation-iteration-count: infinite;
+		animation-timing-function: linear;
+		animation-delay: 0s;
+		animation-direction: normal;
+
+		/* animation: spin 2s linear infinite; */
+	}
+	p {
+		text-align: center;
+		transition: all 0.3s ease;
+	}
+
+	&:hover {
+		background-color: #09b245;
+		p {
+			color: #fff;
+		}
+		img {
+			animation-play-state: paused;
+		}
+	}
+}
+
+.hero {
+	margin: 0 0 50px;
+	/* background-color: red; */
+	padding: 70px 0;
+	min-height: 500px;
+
+	/* background-image: url("../img/1.jpg"); */
+	background-size: cover;
+	background-position: top right;
+	/* background-image: linear-gradient(45deg, #ff0000, #0000ff), url("../img/1.jpg"); */
+	background-image: url("../img/1.jpg");
+
+	background-blend-mode: hard-light;
+
+	/* background-clip: text;
+	color: transparent;
+	font-size: 40px; */
+
+	/* background-attachment: fixed; */
+	/* background-size: contain;
+  background-repeat: no-repeat; */
+	button {
+		padding: 10px 20px;
+		border: 5px solid transparent;
+		background-color: darkcyan;
+		color: #fff;
+		border-radius: 5px;
+		cursor: pointer;
+
+		transition: all 0.7s ease;
+		/* 
+		&:hover {
+			background-color: #5100d4;
+		} */
+
+		animation-name: colorChange;
+		animation-duration: 1s;
+		animation-delay: 0s;
+		animation-iteration-count: infinite;
+		animation-timing-function: ease-in-out;
+		animation-direction: alternate;
+	}
+
+	h1 {
+		border: 5px solid transparent;
+		transition-property: all;
+		transition-duration: 1s;
+		transition-delay: 0.5s;
+		transition-timing-function: cubic-bezier(1, -0.22, 0.32, 1.28);
+		position: fixed;
+		width: 100%;
+		top: 0;
+		left: 0;
+		background-color: #000;
+		color: #fff;
+	}
+}
+
+.hero:hover h1 {
+	background-color: #fff;
+	border-color: red;
+	color: #000;
+}
